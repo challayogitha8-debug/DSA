@@ -6,4 +6,4 @@ def search(arr, target):
     return -1
 
 arr = [10, 20, 30, 40, 50]
-print(search(arr, 10))
+print(search(arr, 40))
